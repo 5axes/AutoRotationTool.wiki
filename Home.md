@@ -8,6 +8,7 @@ Short-cut :
 	- Calculate extended optimal printing orientation: Ctrl+Alt+R       
 	- Rotate Side direction (X): Ctrl+Shift+X
 	- Rotate Main direction (X): Ctrl+Alt+X
+	- Reset Rotation : Ctrl+Alt+I
 
 ## CuraOrientationPlugin
 
