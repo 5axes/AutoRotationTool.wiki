@@ -1,6 +1,6 @@
 # Auto Rotation Tool
 
-The Auto Rotation Tool plugin is a copy of the [CuraOrientationPlugin ](https://github.com/5axes/CuraOrientationPlugin). However, it allows to add an access to the orientation functions from keyboard shortcuts and a contextual menu.
+The Auto Rotation Tool plugin is a copy of the [CuraOrientationPlugin ](https://github.com/nallath/CuraOrientationPlugin). However, it allows to add an access to the orientation functions from keyboard shortcuts and a contextual menu.
 
 Short-cut :
 
